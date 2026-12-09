@@ -1,0 +1,13 @@
+finrl @ git+https://github.com/AI4Finance-Foundation/FinRL.git@c0018c25de864157dc8470f0047b0d10ec721715
+stable-baselines3==2.9.0
+torch==2.14.1
+numpy==2.2.6
+pandas==2.2.3
+matplotlib==3.10.9
+gymnasium==1.4.0
+yfinance==0.2.58
+stockstats==0.5.4
+scipy==1.15.3
+wrds
+swig
+jupyterlab
