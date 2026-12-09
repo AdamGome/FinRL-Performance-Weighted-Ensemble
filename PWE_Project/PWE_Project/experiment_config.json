@@ -1,0 +1,130 @@
+{
+    "project": "Performance-Weighted Ensemble",
+    "seed": 42,
+    "requested_training_timesteps": 4096,
+    "initial_capital": 1000000,
+    "transaction_cost": 0.001,
+    "maximum_shares_per_action": 100,
+    "reward_scaling": 0.0001,
+    "hidden_layers": [
+        64,
+        64
+    ],
+    "temperature": 0.1,
+    "temperature_values": [
+        0.05,
+        0.1,
+        0.25,
+        0.5
+    ],
+    "technical_indicators": [
+        "macd",
+        "boll_ub",
+        "boll_lb",
+        "rsi_30",
+        "cci_30",
+        "dx_30",
+        "close_30_sma",
+        "close_60_sma"
+    ],
+    "stock_tickers": [
+        "AAPL",
+        "AMGN",
+        "AMZN",
+        "AXP",
+        "BA",
+        "CAT",
+        "CRM",
+        "CSCO",
+        "CVX",
+        "DIS",
+        "GS",
+        "HD",
+        "HON",
+        "IBM",
+        "JNJ",
+        "JPM",
+        "KO",
+        "MCD",
+        "MMM",
+        "MRK",
+        "MSFT",
+        "NKE",
+        "NVDA",
+        "PG",
+        "SHW",
+        "TRV",
+        "UNH",
+        "V",
+        "VZ",
+        "WMT"
+    ],
+    "etf_tickers": [
+        "XLK",
+        "XLF",
+        "XLE",
+        "XLV",
+        "XLI",
+        "XLY",
+        "XLP",
+        "XLU",
+        "XLB"
+    ],
+    "agent_configs": {
+        "A2C": {
+            "learning_rate": 0.0007,
+            "n_steps": 5,
+            "ent_coef": 0.005
+        },
+        "PPO": {
+            "learning_rate": 0.00025,
+            "n_steps": 2048,
+            "batch_size": 128,
+            "ent_coef": 0.01
+        },
+        "DDPG": {
+            "learning_rate": 0.0005,
+            "buffer_size": 10000,
+            "batch_size": 64,
+            "learning_starts": 100
+        },
+        "SAC": {
+            "learning_rate": 0.0005,
+            "buffer_size": 10000,
+            "batch_size": 64,
+            "learning_starts": 100
+        },
+        "TD3": {
+            "learning_rate": 0.0005,
+            "buffer_size": 10000,
+            "batch_size": 64,
+            "learning_starts": 100
+        }
+    },
+    "training_period": [
+        "2010-01-04",
+        "2021-09-30"
+    ],
+    "validation_period": [
+        "2021-10-01",
+        "2021-12-31"
+    ],
+    "testing_period": [
+        "2022-01-03",
+        "2023-01-03"
+    ],
+    "python_version": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:15:38) [MSC v.1942 64 bit (AMD64)]",
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "software_versions": {
+        "finrl": "0.3.8",
+        "stable-baselines3": "2.9.0",
+        "torch": "2.14.1",
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "matplotlib": "3.10.9",
+        "gymnasium": "1.4.0",
+        "yfinance": "0.2.58",
+        "stockstats": "0.5.4",
+        "scipy": "1.15.3"
+    }
+}
